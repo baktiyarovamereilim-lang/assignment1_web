@@ -1,0 +1,38 @@
+[
+  {
+    "id": "course-001",
+    "title": "Python Advanced",
+    "instructor": "Mereylim Baktiyarova",
+    "level": "advanced",
+    "credits": 4,
+    "createdAt": "2026-12-17T10:00:00.000Z",
+    "updatedAt": "2026-12-17T16:33:51.662Z"
+  },
+  {
+    "id": "course-002",
+    "title": "Advanced JavaScript",
+    "instructor": "Sarah Johnson",
+    "level": "advanced",
+    "credits": 6,
+    "createdAt": "2026-12-17T10:00:00.000Z",
+    "updatedAt": "2026-12-17T10:00:00.000Z"
+  },
+  {
+    "id": "course-003",
+    "title": "HTML and CSS",
+    "instructor": "Michael Brown",
+    "level": "beginner",
+    "credits": 3,
+    "createdAt": "2026-12-17T10:00:00.000Z",
+    "updatedAt": "2026-12-17T10:00:00.000Z"
+  },
+  {
+    "id": "course-004",
+    "title": "Database Systems",
+    "instructor": "Emily Davis",
+    "level": "intermediate",
+    "credits": 5,
+    "createdAt": "2026-12-17T10:00:00.000Z",
+    "updatedAt": "2026-12-17T10:00:00.000Z"
+  }
+]
